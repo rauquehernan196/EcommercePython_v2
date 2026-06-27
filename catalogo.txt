@@ -6,3 +6,7 @@
 6,Sekiro: Shadows Die Twice,hack_and_slash,49990
 7,Elden Ring,mundo_abierto,52990
 8,Armored Core VI,mechas,54990
+9,Cyberpunk 2077,mundo_abierto,39990
+10,Shadow of the Colossus,mundo_abierto,29990
+11,Lies of P,accion_rpg,45990
+12,Hollow Knight,metroidvania,14990
